@@ -1,0 +1,42 @@
+{
+  "name": "pal-kanakku",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first daily-delivery tracker and monthly bill generator for households and local vendors (Tamil & English)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "server": "node server/index.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "eval:billing": "vitest run tests/billing-property.test.ts tests/reference-bills.test.ts",
+    "eval:security": "vitest run tests/server-isolation.test.ts",
+    "eval:sync": "vitest run tests/sync-offline.test.ts",
+    "eval:voice": "vitest run tests/voice-tamil.test.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.475.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "fast-check": "^3.23.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pal Kanakku">
+  <rect width="512" height="512" rx="112" fill="#0F4C5C"/>
+  <path d="M256 96c-14 0-26 9-30 22l-26 86-18 28c-10 16-14 34-14 52v110c0 24 20 44 44 44h88c24 0 44-20 44-44V284c0-18-4-36-14-52l-18-28-26-86c-4-13-16-22-30-22z" fill="#F7F5F0"/>
+  <rect x="212" y="76" width="88" height="32" rx="12" fill="#E3973B"/>
+  <path d="M188 308c32-18 68 18 104 0 18-9 34-4 40 4v82c0 12-10 22-22 22H202c-12 0-22-10-22-22v-76c2-4 4-8 8-10z" fill="#C9E4E7"/>
+  <circle cx="256" cy="256" r="18" fill="#0F4C5C"/>
+</svg>

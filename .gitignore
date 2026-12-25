@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-server/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+.idea/
