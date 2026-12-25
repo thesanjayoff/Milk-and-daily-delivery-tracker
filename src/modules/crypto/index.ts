@@ -225,7 +225,7 @@ export async function loadEncryptedLocalState<T>(dbName: string, version: number
   }
 }
 
-export async function wipeEncryptedLocalState(dbName: string, version: number): Promise<void> {
+export async function wipeEncryptedLocalState(dbName: string, _version: number): Promise<void> {
   try {
     localStorage.removeItem(DEVICE_KEY_NAME);
     localStorage.removeItem(`${dbName}:app-state`);

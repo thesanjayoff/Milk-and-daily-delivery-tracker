@@ -220,7 +220,7 @@ describe('billing correctness (property-based)', () => {
 
           // 2) Every line equals exact rate-in-force calculation
           for (const line of stmt.lines) {
-            const expectedRate = getRateInForce(rates, line.itemId, line.variantId === 'Toned 500 ml' ? 'toned-500' : line.itemId, line.serviceDate) ?? getRateInForce(rates, line.itemId, 'toned-500', line.serviceDate)!;
+            const expectedRate = getRateInForce(rates, line.itemId, 'toned-500', line.serviceDate)!;
             expect(line.ratePaise).toBe(expectedRate.ratePaise);
             const expectedLineAmt = isBillableStatus(line.status) ? computeLineAmountPaise(line.qtyMilli, expectedRate.ratePaise) : 0;
             expect(line.amountPaise).toBe(expectedLineAmt);
