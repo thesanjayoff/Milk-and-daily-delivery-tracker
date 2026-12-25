@@ -61,8 +61,11 @@ function getLatestDeliveryEvent(
       if (p.householdId !== householdId) return false;
       if (p.serviceDate !== serviceDate) return false;
       if (p.itemId !== itemId || p.variantId !== variantId) return false;
-      if (subscriptionId !== undefined && p.subscriptionId && p.subscriptionId !== subscriptionId) {
-        return false;
+      if (subscriptionId !== undefined) {
+        // Standalone extras (no subscriptionId and status 'extra') must be billed separately,
+        // never overriding the scheduled delivery for the same day.
+        if (!p.subscriptionId && p.status === 'extra') return false;
+        if (p.subscriptionId && p.subscriptionId !== subscriptionId) return false;
       }
       return true;
     })
