@@ -387,8 +387,7 @@ button:focus-visible {
 
 .route-stop {
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 5px solid var(--primary);
+  border: 1.5px solid var(--border);
   border-radius: var(--radius);
   padding: 12px;
   display: flex;
@@ -396,9 +395,9 @@ button:focus-visible {
   gap: 10px;
 }
 
-.route-stop.done { border-left-color: var(--ok); }
-.route-stop.missed { border-left-color: var(--bad); }
-.route-stop.paused { border-left-color: var(--muted); opacity: 0.82; }
+.route-stop.done { border-color: #9dcbb2; background: #f6fcf8; }
+.route-stop.missed { border-color: #df9f9f; background: #fef7f7; }
+.route-stop.paused { border-color: var(--border); background: var(--surface-alt); opacity: 0.86; }
 
 .route-stop-top {
   display: flex;
